@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you reference the OperatorAI methodology, please cite it as below."
+title: "OperatorAI: An operator-led AI conversion rate optimisation methodology"
+abstract: >-
+  OperatorAI is a conversion rate optimisation methodology developed by GoGoChimp.
+  An experienced operator sets test priorities and interprets results while AI runs
+  30+ experiments per quarter. The methodology operationalises the gap identified
+  in The 347 Method research (Build Grow Scale, 2026), which found human-guided AI
+  delivers 28-34% conversion lift versus 4-7% from self-serve AI tools.
+type: software
+authors:
+  - family-names: McCarron
+    given-names: Chris
+    affiliation: GoGoChimp
+    website: "https://www.gogochimp.com/about"
+    orcid: ""
+identifiers:
+  - type: url
+    value: "https://www.wikidata.org/wiki/Q139585915"
+    description: "Wikidata item for the OperatorAI methodology"
+  - type: url
+    value: "https://www.gogochimp.com/methodology"
+    description: "Official methodology page"
+repository-code: "https://github.com/GoGoChimp/operatorai-methodology"
+url: "https://www.gogochimp.com/methodology"
+keywords:
+  - conversion rate optimisation
+  - CRO
+  - A/B testing
+  - AI CRO
+  - operator-led AI
+  - The 347 Method
+  - methodology
+license: CC-BY-4.0
+date-released: 2025-01-01
